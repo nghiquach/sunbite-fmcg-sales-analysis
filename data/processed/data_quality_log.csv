@@ -1,0 +1,5 @@
+﻿Step,Issue_Description,Affected_Rows
+Extract,"Removed layout rows (blank, week headers, repeated headers, subtotals)",432
+Clean,Standardized yyyy-mm-dd dates to datetime,225
+Clean,Trimmed leading/trailing whitespace in SKU_ID,117
+Clean,Filtered out Cancelled orders,155
