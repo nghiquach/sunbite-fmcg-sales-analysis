@@ -1,6 +1,17 @@
 # 📊 Phân tích Tình hình Kinh doanh & Sức khỏe Tệp Khách hàng B2B FMCG tại TP.HCM (2024–2025)
-
+---
+Note: Full analysis report and documentation are written in Vietnamese to align with local market context
+---
 Dự án xây dựng quy trình xử lý dữ liệu tự động (**Python ETL**), hệ thống **Dashboard tương tác 4 trang trên Excel** và **Báo cáo chiến lược** nhằm đánh giá sức khỏe kinh doanh, hiệu quả danh mục sản phẩm, chất lượng đơn hàng và mức độ giữ chân khách hàng (**RFM**) cho doanh nghiệp bánh kẹo B2B **SunBite Foods** tại TP.HCM giai đoạn 2024–2025.
+
+---
+
+## 📄 Báo cáo Phân tích Chi tiết (PDF) & Dashboard
+
+Xem toàn bộ báo cáo trình bày trực quan (đọc trực tiếp trên GitHub không cần tải về) và file Dashboard tương tác tại đây:
+
+* **[Mở Báo cáo Phân tích Kinh doanh & Giữ chân Khách hàng SunBite (PDF)](<./report/SunBite_Report_Quách Quỳnh Thục Nghi.pdf>)**
+* **[Mở / Tải File Dashboard Tương tác 4 Trang (Excel)](<./dashboard/SunBite_Sales_Report.xlsx>)**
 
 ---
 
@@ -8,7 +19,7 @@ Dự án xây dựng quy trình xử lý dữ liệu tự động (**Python ETL*
 
 Dữ liệu bán hàng thực tế bị phân mảnh qua nhiều file Excel theo năm, tách thành **24 sheet tháng** với bố cục khối tuần xen kẽ dòng cộng dồn và dòng trống. Việc chỉ nhìn vào tổng doanh thu khiến ban lãnh đạo khó phát hiện các điểm nghẽn vận hành và rủi ro mất khách hàng.
 
-> **Câu hỏi trọng tâm:** Đằng sau bức tranh doanh thu tổng (~10,8 tỷ VNĐ), sức khỏe thực sự của hoạt động kinh doanh theo kênh bán, danh mục sản phẩm, chất lượng đơn hàng và tệp 90 khách hàng sỉ đang ở trạng thái nào và đâu là những rủi ro cần ưu tiên xử lý ngay?
+> **Câu hỏi trọng tâm:** Đằng sau bức tranh doanh thu tổng (~10,8 tỷ VNĐ), sức khỏe thực sự của hoạt động kinh doanh theo kênh bán, danh mục sản phẩm, chất lượng đơn hàng và tệp 90 khách hàng sỉ đang ở trạng thái nào — và đâu là những rủi ro cần ưu tiên xử lý ngay?
 
 ---
 
@@ -54,13 +65,13 @@ Toàn bộ dữ liệu thô được tự động hóa xử lý bằng **Python 
 
 ### 🔹 1. Tổng quan Kinh doanh & Kênh bán
 * **Lệch pha nguồn lực GT – MT:** Hai kênh vận động ngược chiều ở **3/4 quý**; riêng Q4/2025 khi MT bật tăng **+18%** thì GT lao dốc **-27%**.
-* **Cú rơi Tháng 11:** Doanh thu chạm đáy năm vào Tháng 11/2025 do lượng mua tổng trong tháng 11 giảm và có sự giảm sâu ở nhóm hàng giá cao nhất(`Pie` giảm gần một nửa so với Tháng 9).
+* **Cú rơi Tháng 11:** Doanh thu chạm đáy năm vào Tháng 11/2025 do lượng mua tổng trong tháng 11 giảm và sự giảm sâu ở nhóm hàng giá cao nhất (`Pie` giảm gần một nửa so với Tháng 9).
 * **Phụ thuộc nhân sự đơn điểm:** Riêng `Nguyen Minh Tuan` đóng góp **4,11 tỷ VNĐ (~38% tổng doanh thu)**, lớn hơn tổng 3 nhân sự cuối bảng cộng lại.
 
 ### 🔹 2. Danh mục Sản phẩm & Khu vực
 * **Nghịch lý AOV:** AOV toàn công ty tăng nhẹ (**+0,5% YoY**), nhưng khi bóc tách theo ngành hàng thì **3/4 ngành đều giảm** (`Pie`, `Cake`, `Snack`), chỉ duy nhất `Biscuit` tăng (**+1,9%**).
 * **Thị hiếu đảo ngược theo địa bàn:** Trung tâm (**~83% MT**) và Phía Đông (**~73% MT**) chuộng hàng hộp giá cao (`Pie`, `Cake`), trong khi Tây Nam (**~61% GT**) tiêu thụ mạnh hàng xoay vòng nhanh (`Biscuit`, `Snack`).
-* **Cấu trúc đuôi dài:** Ở cả 4 ngành hàng, 2 SKU chủ lực luôn gánh phần lớn doanh số cho 1 SKU đuôi dài kém hiệu quả.
+* **Cấu trúc đuôi dài:** Ở cả 4 ngành hàng, 2 SKU chủ lực luôn gánh phần lớn doanh số cho 1 SKU kém hiệu quả.
 
 ### 🔹 3. Chất lượng Đơn hàng & Hàng trả lại
 * **Chu kỳ trả hàng:** Tỷ lệ mua lại (`Reorder Rate`) tăng bền vững, nhưng hàng trả lại lặp lại rõ rệt vào **Tháng 2–4** và tạo đỉnh vào **Tháng 8**.
@@ -73,9 +84,9 @@ Toàn bộ dữ liệu thô được tự động hóa xử lý bằng **Python 
 
 ## 5. Kế hoạch Hành động Đề xuất
 
-1. **Phân bổ Vị trí, Kênh bán & Danh mục:** Tách lịch đẩy kênh GT/MT theo giai đoạn; kiểm tra trực tiếp nguyên nhân trả hàng ở `Pie Matcha` & 2 mã `Snack`.
-2. **Phân bổ cho Nhân sự:** Đưa toàn bộ dữ liệu khách hàng của `Nguyen Minh Tuan` lên hệ thống chung để giảm rủi ro phụ thuộc; giữ `Nguyen Minh Tuan` tập trung vào thế mạnh chốt đơn/tăng giá trị đơn ở nhóm khách lớn (Champions), đồng thời chuyển bớt một phần danh mục khách MT và nhóm At Risk sang `Le Hoang Nam` và `Vo Quoc Bao` (2 nhân sự giữ tỷ lệ khách chất lượng cân bằng nhất).
-3. **Sức khỏe Tệp khách hàng:** Xử lý trực tiếp 1–1 5 khách MT của Tuấn và 2 khách chưa mua hàng trang vòng 3–4 tháng của Mai; triển khai gói kích hoạt lại tệp `Hibernating` kênh GT Tây Nam bằng sản phẩm mồi `Snack`.
+1. **Phân bổ Vị trí, Kênh bán & Danh mục:** Tách lịch đẩy kênh GT/MT theo giai đoạn; đẩy `Pie`/`Cake` tại Trung tâm – Phía Đông (MT) và phủ `Biscuit`/`Snack` tại Tây Nam (GT); kiểm tra trực tiếp nguyên nhân trả hàng ở `Pie Matcha` & 2 mã `Snack`.
+2. **Phân bổ cho Nhân sự:** Đưa toàn bộ dữ liệu khách hàng của `Nguyen Minh Tuan` lên hệ thống chung để giảm rủi ro phụ thuộc; giữ `Nguyen Minh Tuan` tập trung vào thế mạnh chốt đơn/tăng giá trị đơn ở nhóm khách lớn (Champions), đồng thời chuyển bớt một phần danh mục khách MT và nhóm At Risk sang `Le Hoang Nam` và `Vo Quoc Bao` (2 nhân sự giữ tỷ lệ khách chất lượng cân bằng nhất)..
+3. **Sức khỏe Tệp khách hàng:** Xử lý trực tiếp 1–1 5 khách MT của Tuấn và 2 khách đã không mua hàng trong 3–4 tháng của Mai); triển khai gói kích hoạt lại tệp `Hibernating` kênh GT Tây Nam bằng sản phẩm mồi `Snack`.
 
 ---
 
